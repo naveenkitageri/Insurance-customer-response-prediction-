@@ -63,7 +63,7 @@ def train_model(df):
     print("Model training done....")
 
     # downloading train data 
-    BASE_DIR = os.path.dirname(os.path.abspath(__file__)
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     MODEL_COLUMNS_PATH = os.path.join(BASE_DIR, "model_columns.joblib")
     PREMIUM_BOUND_PATH = os.path.join(BASE_DIR, "premium_bounds.joblib")
     MODEL_PATH = os.path.join(BASE_DIR, "RF_model.joblib")
